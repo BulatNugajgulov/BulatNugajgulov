@@ -15,11 +15,11 @@
 **<h3 align="left">Connect with me:</h3>** 
 <p align="left"><a href="https://github.com/BulatNugajgulov" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" height="28" style="margin-right: 4px"></a></p>
 
- **<h3 align="left">🚀 16 year old beginner Java developer</h3>**
+ **<h3 align="left">🚀 18 year old beginner QA</h3>**
 
 **<h3 align="left">Rapid Fire</h3>**
 
-- 🌱 I'm currently learning: **📚 JAVA Core**
+- 🌱 I'm currently learning: **📚 Object-oriented programming PYTHON **
 - 💬 Ask me about: **💡 something**
 
  **<h3 align="left">Skills</h3>**
