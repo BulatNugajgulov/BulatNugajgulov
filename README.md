@@ -19,7 +19,7 @@
 
 **<h3 align="left">Rapid Fire</h3>**
 
-- 🌱 I'm currently learning: **📚 Object-oriented programming PYTHON **
+- 🌱 I'm currently learning: **📚 Playwright PYTHON **
 - 💬 Ask me about: **💡 something**
 
  **<h3 align="left">Skills</h3>**
