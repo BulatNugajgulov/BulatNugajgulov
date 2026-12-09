@@ -28,13 +28,11 @@
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Allure](https://img.shields.io/badge/Allure-8A4182?style=for-the-badge)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 
-**Also:** Requests, Pydantic, Faker, pytest-xdist, Ruff, Charles Proxy, REST/JSON, ADB, Logcat, Chrome DevTools, Scrum, Kanban
+**Also:** Requests, Pydantic, Faker, Charles Proxy, REST/JSON, ADB, Logcat, Chrome DevTools, Scrum
 
 **Testing:** functional, regression, exploratory, negative; equivalence classes, boundary values
 
